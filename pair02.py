@@ -1,6 +1,6 @@
 # < > >= <= !=
 # and or not
-
+print("Не вбивайте будь ласка uwu")
 a,b=map(int,input().split()); print(a if a>b else b if b>a else "a==b")
 a,b,c = map(int,input().split())
 # if a>b:
